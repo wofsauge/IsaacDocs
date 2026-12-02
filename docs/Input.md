@@ -22,7 +22,9 @@ tags:
 
     Prior to rep+ 1.9.7.19, the keyboard index was 0. Any other controllers (e.g. xbox controller) would start at 1 and increment from there.
 
-    As of rep+ 1.9.7.19, the keyboard index is -2. Any other controllers start at 0.
+    In rep+ 1.9.7.19, the keyboard index was -2. Any other controllers would start at 0.
+
+    As of rep+ 1.9.7.20, the keyboard can be indexed at -2 and 0. Any other controllers start at 1.
 
 ## Functions
 ### Get·Action·Value () {: aria-label='Functions' }
