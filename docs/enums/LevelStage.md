@@ -19,7 +19,7 @@ tags:
 |[ ](#){: .alldlc .tooltip .badge }|11 |STAGE6 {: .copyable } | 11 | Dark Room, Chest |
 |[ ](#){: .alldlc .tooltip .badge }|12 |STAGE7 {: .copyable } | 12 | The Void |
 |[ ](#){: .reporplus .tooltip .badge }|13 |STAGE8 {: .copyable } | 13  | Home |
-|[ ](#){: .alldlc .tooltip .badge }|14 |NUM_STAGES {: .copyable } | 14 | (No actual Level, but can be visited ingame. it is a stage full of greed mode rooms, but every wave is its own room.) |
+|[ ](#){: .alldlc .tooltip .badge }|14 |NUM_STAGES {: .copyable } | 14 | No actual Level, but can be visited ingame.<br><br>[ ](#){: .abrep .tooltip .badge }: A stage full of greed mode rooms, but every wave is its own room.<br>[ ](#){: .repplus .tooltip .badge }: Acts as a replica of the "Home" stage. |
 |[ ](#){: .alldlc .tooltip .badge }|1 |STAGE1_GREED {: .copyable } | 1 | Basement (Greed) |
 |[ ](#){: .alldlc .tooltip .badge }|2 |STAGE2_GREED {: .copyable } | 2 | Caves (Greed) |
 |[ ](#){: .alldlc .tooltip .badge }|3 |STAGE3_GREED {: .copyable } | 3 | Depths (Greed) |
