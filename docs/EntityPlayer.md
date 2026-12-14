@@ -856,7 +856,10 @@ ___
 ### Get·Bomb·Variant () {: aria-label='Functions' }
 [ ](#){: .alldlc .tooltip .badge }
 #### [BombVariant](enums/BombVariant.md) GetBombVariant ( [TearFlags](enums/TearFlags.md) TearFlags, boolean ForceSmallBomb ) {: .copyable aria-label='Functions' }
-Pass tear flags to add extra effects to the bomb visual like burn -> hot bombs, even if player doesn't have Hot Bombs collectible. ForceSmallBomb will override large bomb variants for TEAR_PERSISTENT.
+Pass tear flags to add extra effects to the bomb visuals (i.e. `TEAR_BURN` -> Hot Bombs even if player doesn't have the Hot Bombs collectible). `ForceSmallBomb` will override large bomb variants for `TEAR_PERSISTENT`.
+
+???+ warning "Version information"
+	This function will always return `0` in Repentance and Repentance+!
 
 ___
 ### Get·Bone·Hearts () {: aria-label='Functions' }
