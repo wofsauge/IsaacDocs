@@ -18,6 +18,9 @@ tags:
 ???+ note "Controllers"
     You can get the controller id/index for a player like so: `Isaac.GetPlayer().ControllerIndex`
 
+    ???+ bug
+        In rep+ 1.9.7.20, ControllerIndex returns 4294967294 for keyboard players. This technically works with the Input functions. Just be aware if you were expecting a smaller number. Other controllers return starting with 0 rather than 1 so you'll need to add 1 to this value when using the Input functions.
+
     A controller index of -1 can be used to check against all controllers.
 
     Prior to rep+ 1.9.7.19, the keyboard index was 0. Any other controllers (e.g. xbox controller) would start at 1 and increment from there.
