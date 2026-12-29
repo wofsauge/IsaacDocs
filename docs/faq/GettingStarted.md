@@ -46,10 +46,10 @@ The options.ini file is located here:
 
     ```
     Repentance+:
-    /Users/[username]/Library/Application Support/Binding of Isaac Repentance+\options.ini
+    /Users/[username]/Library/Application Support/Binding of Isaac Repentance+/options.ini
     
     Repentance:
-    C/Users/[username]/Library/Application Support/Binding of Isaac Repentance\options.ini
+    /Users/[username]/Library/Application Support/Binding of Isaac Repentance/options.ini
 
     Afterbirth+:
     /Users/[username]/Library/Application Support/Binding of Isaac Afterbirth+/options.ini
@@ -59,14 +59,16 @@ The options.ini file is located here:
 
     ```
     Repentance+:
-    ~/.steam/steamapps/compatdata/250900/pfx/users/steamuser/Documents/My Games/Binding of Isaac Repentance+\options.ini
+    ~/.local/share/Steam/steamapps/compatdata/250900/pfx/drive_c/users/steamuser/Documents/My Games/Binding of Isaac Repentance+/options.ini
     
     Repentance:
-    ~/.steam/steamapps/compatdata/250900/pfx/users/steamuser/Documents/My Games/Binding of Isaac Repentance\options.ini
+    ~/.local/share/Steam/steamapps/compatdata/250900/pfx/drive_c/users/steamuser/Documents/My Games/Binding of Isaac Repentance/options.ini
 
     Afterbirth+:
-    ~/.steam/steamapps/compatdata/250900/pfx/users/steamuser/Documents/My Games/Binding of Isaac Afterbirth+/options.ini
+    ~/.local/share/Steam/steamapps/compatdata/250900/pfx/drive_c/users/steamuser/Documents/My Games/Binding of Isaac Afterbirth+/options.ini
     ```
+
+    Flatpak or Snap Steam, or a library on another drive? [This converter](https://steamvaults.org/tools/proton-path-converter#path=%25USERPROFILE%25%5CDocuments%5CMy+Games%5CBinding+of+Isaac+Repentance%2B%5Coptions.ini&app=250900&steam=flatpak) shows the full path.
     
 
 
